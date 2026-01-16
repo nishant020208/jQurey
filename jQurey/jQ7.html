@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+     <script>
+        $(document).ready(function(){
+        $("#b1").click(function(){
+            $("#abc").animate({left : "10px",opacity: '.1'},500)
+             $("#abc").animate({top : "10px",opacity: '1'},500)
+             $("#abc").animate({left : "1000px",opacity: '.1'},500)
+             $("#abc").animate({top : "300px",opacity: '1'},500)
+        })
+        })
+     </script>
+</head>
+<body>
+    <input type="button" id="b1" value="MOVE">
+    <br><br>
+
+    <div id="abc" style="position: absolute; top: 300px; right: 500px; width: 100px; height: 100px; background-color: red;" >
+        <img src="images/car.gif" alt="1">
+    </div>
+</body>
+</html>

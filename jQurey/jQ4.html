@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script>
+        $(document).ready(function () {
+            $("#b1").mouseover(function () {
+                $("div").fadeOut(1000);
+            });
+
+            $("#b2").mouseover(function () {
+                $("div").fadeIn(1000);
+            });
+
+        })
+
+    </script>
+</head>
+
+<body style="background-color: black;">
+    <input type="button" value="FADE OUT" id="b1" style="background-color:greenyellow;">
+    <input type="button" value="FADE IN" id="b2" style="background-color: yellow;">
+    <div>
+        <div id="abc"
+            style="position: absolute;top: 200px;left: 600px;width: 300px;height: 300px;background-color: lightcoral;border-radius: 180px;">
+        </div>
+    </div>
+    </div>
+    <br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+    <h1 style="color: green;">
+        WOW WHAT AN EFFECT!!!
+    </h1>
+
+</body>
+
+</html>

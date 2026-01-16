@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+     <script>
+        $(document).ready(function(){
+        $("#b1").click(function(){
+           
+            
+            $("#abc").animate({width  : "500px", top : "800px"},500)
+            
+        })
+        })
+     </script>
+</head>
+<body>
+    
+    <input type="button" id="b1" value="MOVE">
+    <img src="images/carf.jpg" alt="1" id="a" style="position: absolute;  height: 1100px; width: 3000px; ">
+    <br><br>
+
+         
+          <img src="images/carf1.jpg" alt="1" id="abc" style="position: absolute; top: 700px; right: 800px; width: 200px; ">
+        
+    
+</body>
+</html>
